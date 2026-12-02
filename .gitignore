@@ -1,0 +1,11 @@
+﻿# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Java compiled output
+*.class
+
+# OS files
+.DS_Store
+Thumbs.db
